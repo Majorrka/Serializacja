@@ -1,0 +1,6 @@
+{
+  "imie" : "Jan Kowalski",
+  "wiek" : 22,
+  "kierunek" : "Informatyka",
+  "hobby" : [ "Spanie" ]
+}

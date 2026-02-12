@@ -1,0 +1,16 @@
+[ {
+  "tytul" : "Chemia Nowa Era",
+  "autor" : "Donald Trump",
+  "rokWydania" : 1792,
+  "dostepna" : true
+}, {
+  "tytul" : "Jak zostac psem",
+  "autor" : "Kazimierz III Wielki",
+  "rokWydania" : 1292,
+  "dostepna" : false
+}, {
+  "tytul" : "Ludki atakuja swiat",
+  "autor" : "Władysław Zaborowski",
+  "rokWydania" : 2092,
+  "dostepna" : true
+} ]
